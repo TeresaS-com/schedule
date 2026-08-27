@@ -1,0 +1,38 @@
+th {
+    border: 1px solid black;
+}
+
+
+/* td {
+    border: 1px solid black;
+} */
+
+tr {
+    border: 2px solid black;
+    border-collapse: collapse;
+    margin: 20px;
+    text-align: center;
+    background-color: rgb(146, 146, 202);
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.sleeping {
+    background-color: rgb(86, 115, 128);
+}
+
+.playing-roblox {
+    background-color: lightgreen;
+}
+
+#important {
+    background-color: rgba(205, 5, 5, 0.888);
+}
+
+body {
+    background-color: lightgray;
+}
